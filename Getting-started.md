@@ -20,6 +20,8 @@ See the menu in the template.
 
 ## Color combination of side panel and menu
 
+Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-menu/blob/master/scss/themes/_colors.scss)
+
 | Sidebar color class   | Menu color class      | Hidden menu color class | Scrollbar color class |
 | --------------------- | --------------------- | ----------------------- | --------------------- |
 | sidebar-bg-white      | list-bg-white         | list-bg-menu-*          |  scrollbar-bg-white   |
