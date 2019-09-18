@@ -2,7 +2,7 @@
 
 Simple and fast sidebar skeleton is build on Bootstrap. So you should be aware of how Bootstrap itself is used. The advantage is also knowledge of sass, npm, grunt.
 
-The sidebar menu is built on the sidebar skeleton. I recommend you look at it.
+**The sidebar menu is built on the sidebar skeleton. I recommend you look at it.**
 
 ## See the html template code
 
