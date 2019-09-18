@@ -25,6 +25,11 @@ See the menu in the template.
 | sidebar-bg-white      | list-bg-white         | list-bg-menu-*          |  scrollbar-bg-white   |
 | sidebar-bg-light      | list-bg-light         | list-bg-menu-*          |  scrollbar-bg-light   |
 | sidebar-bg-dark       | list-bg-dark          | list-bg-menu-*          |  scrollbar-bg-dark    |
-| sidebar-bg-blue       | list-bg-blue          |            x            |  scrollbar-bg-blue    |
-
-
+| sidebar-bg-blue       | list-bg-blue          | -                       |  scrollbar-bg-blue    |
+| sidebar-bg-purple     | list-bg-purple        | -                       |  scrollbar-bg-purple  |
+| sidebar-bg-pink       | list-bg-pink          | -                       |  scrollbar-bg-pink    |
+| sidebar-bg-red        | list-bg-red           | -                       |  scrollbar-bg-red     |
+| sidebar-bg-orange     | list-bg-orange        | -                       |  scrollbar-bg-orange  |
+| sidebar-bg-green      | list-bg-green         | -                       |  scrollbar-bg-green   |
+| sidebar-bg-teal       | list-bg-teal          | -                       |  scrollbar-bg-teal    |
+| sidebar-bg-cyan       | list-bg-cyan          | -                       |  scrollbar-bg-cyan    |
