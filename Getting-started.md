@@ -18,11 +18,13 @@ See the menu in the template.
 | Marks the drop-down menu icon   | link-arrow           |
 | Marks the hidden drop-down menu | list-hidden          |
 
-## Coloring menu
+## Color combination of side panel and menu
 
-I recommend coloring the menu according to the color sidebar.
-If you use **sidebar-bg-light**, use the **list-bg-light** menu that is customized for that.
+| Sidebar color class   | Menu color class      | Hidden menu color class | Scrollbar color class |
+| --------------------- | --------------------- | ----------------------- | --------------------- |
+| sidebar-bg-white      | list-bg-white         | list-bg-menu-*          |  scrollbar-bg-white   |
+| sidebar-bg-light      | list-bg-light         | list-bg-menu-*          |  scrollbar-bg-light   |
+| sidebar-bg-dark       | list-bg-dark          | list-bg-menu-*          |  scrollbar-bg-dark    |
+| sidebar-bg-blue       | list-bg-blue          |            x            |  scrollbar-bg-blue    |
 
-Light and dark menus can be combined with additional colors for menus, **not recommended for color side panel**.
-So we add class for example **list-bg-menu-purple**.
 
