@@ -22,4 +22,5 @@ I recommend coloring the menu according to the color sidebar.
 If you use **sidebar-bg-light**, use the **list-bg-light** menu that is customized for that.
 
 Light and dark menus can be combined with additional colors for menus, not recommended for color side panel.
+So we add class for example **list-bg-menu-purple**.
 
