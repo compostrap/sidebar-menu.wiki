@@ -19,5 +19,5 @@ See the menu in the template.
 ## Coloring menu
 
 I recommend coloring the menu according to the color sidebar.
-If you use sidebar-bg-light, use the list-bg-light menu that is customized for that.
+If you use **sidebar-bg-light**, use the **list-bg-light** menu that is customized for that.
 
