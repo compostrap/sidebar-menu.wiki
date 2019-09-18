@@ -16,3 +16,8 @@ See the menu in the template.
 | Marks the drop-down menu icon   | link-arrow           |
 | Marks the hidden drop-down menu | list-hidden          |
 
+## Coloring menu
+
+I recommend coloring the menu according to the color sidebar.
+If you use sidebar-bg-light, use the list-bg-light menu that is customized for that.
+
