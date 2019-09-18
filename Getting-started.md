@@ -8,6 +8,8 @@ https://raw.githubusercontent.com/compostrap/sidebar-menu/master/demo.html
 
 ## Important classes in the menu
 
+See the menu in the template.
+
 | Info                            | Class name           |
 | ------------------------------- | -------------------- |
 | Marks the active item           | link-current         |
