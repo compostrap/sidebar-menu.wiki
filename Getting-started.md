@@ -6,3 +6,11 @@ Simple and fast sidebar skeleton is build on Bootstrap. So you should be aware o
 
 https://raw.githubusercontent.com/compostrap/sidebar-menu/master/demo.html
 
+## 
+
+| Important classes in the menu | Class name           |
+| ----------------------------- | -------------------- |
+| Marks the active item         | link-current         |
+| Marks the drop-down menu icon | link-arrow           |
+| Marks the drop-down menu      | list-hidden          |
+
