@@ -8,9 +8,9 @@ https://raw.githubusercontent.com/compostrap/sidebar-menu/master/demo.html
 
 ## 
 
-| Important classes in the menu | Class name           |
-| ----------------------------- | -------------------- |
-| Marks the active item         | link-current         |
-| Marks the drop-down menu icon | link-arrow           |
-| Marks the drop-down menu      | list-hidden          |
+| Important classes in the menu   | Class name           |
+| ------------------------------- | -------------------- |
+| Marks the active item           | link-current         |
+| Marks the drop-down menu icon   | link-arrow           |
+| Marks the hidden drop-down menu | list-hidden          |
 
