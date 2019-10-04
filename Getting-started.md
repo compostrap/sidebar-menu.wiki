@@ -1,12 +1,14 @@
-## Introduction
+**Introduction**
+
 Simple and fast multi-level sidebar menu on Bootstrap. So you should be aware of how Bootstrap itself is used. The advantage is also knowledge of sass, npm, grunt.
 
 **The sidebar menu is built on the sidebar skeleton. I recommend you [look at it](https://github.com/compostrap/sidebar-skeleton).**
 
-## See the html template code
+**See the html template code**
+
 https://raw.githubusercontent.com/compostrap/sidebar-menu/master/demo.html
 
-## Important classes in the menu
+**Important classes in the menu**
 See the menu in the template.
 
 | Info                            | Class name           |
@@ -15,7 +17,8 @@ See the menu in the template.
 | Marks the drop-down menu icon   | link-arrow           |
 | Marks the hidden drop-down menu | list-hidden          |
 
-## Color combination of side panel and menu
+**Color combination of side panel and menu**
+
 Colors are the same as bootstrap. Add more colors in [_colors.scss](https://github.com/compostrap/sidebar-menu/blob/master/scss/themes/_colors.scss)
 
 | Sidebar color class   | Menu color class      | Hidden menu color class | Scrollbar color class |
